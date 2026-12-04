@@ -1,0 +1,15 @@
+
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+
+# MATLAB generated directories
+slprj/
+codegen/
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp

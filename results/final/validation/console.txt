@@ -1,0 +1,260 @@
+
+demoEnvironment
+Environment initialized successfully.
+Grid size: 20 x 20
+Max terrain height: 1.2000
+Min terrain height: 0.0081
+Number of terrain samples: 40000
+Multi-UAV PSO Simulation
+             gridSize: [20 20]
+            spaceSize: [20 20 1.5]
+             cellSize: 50
+              numUAVs: 3
+         numWaypoints: 8
+            unitPower: 20
+             uavSpeed: 10
+          minSafeDist: 0.2
+         numParticles: 32
+        maxIterations: 100
+             standard: [1×1 struct]
+             modified: [1×1 struct]
+        particleSweep: [1×6 double]
+             SAIRange: [4 10]
+            riskRange: [1 5]
+                 seed: 0
+      experimentSeeds: [1×10 double]
+            numTrials: 10
+      benchmarkTarget: 8
+      numTerrainPeaks: 10
+    terrainResolution: 200
+     maxTerrainHeight: 1.2
+        terrainCenter: [10×2 double]
+                gamma: [10×1 double]
+                  eta: 1
+                phiER: 1
+               phiHAR: 1
+              SAIHigh: 10
+            SAIMedium: 7
+               SAILow: 4
+         SAIEdgeWidth: 5
+       SAIMiddleWidth: 1
+     numCoverageCells: 4
+                   w1: 1
+                   w2: 1
+                   w3: 1
+       SAIWeightSweep: [1 2 3 4 5 6]
+              penalty: -10
+
+All environment validation tests passed.
+
+Environmental Risk Map
+Minimum risk: 1.00
+Maximum risk: 5.00
+Average risk: 2.9625
+All environmental risk validation tests passed.
+
+Surveillance Area Importance Map
+Minimum SAI: 4.00
+Maximum SAI: 10.00
+Average SAI: 8.7700
+Total SAI: 3508.00
+All SAI map validation tests passed.
+
+testPSO
+
+Conventional PSO
+Best x: 0.00000138
+Best y: 0.00000052
+Best fitness: -0.00000000
+
+Modified PSO
+Best x: -0.00101034
+Best y: -0.00351012
+Best fitness: -0.00001334
+All PSO validation tests passed.
+testPSOHistory
+Best x: -0.00931807
+Best y: 1.58136815
+Best fitness: 8.1062135894
+    <strong>Iteration</strong>          <strong>Minimum</strong>               <strong>Average</strong>          <strong>IterationBest</strong>         <strong>GlobalBest</strong>   
+    <strong>_________</strong>    <strong>____________________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>________________</strong>
+
+         1          -2.17843394765322    2.39453181328773    7.35339693578488    7.35339693578488
+         2          -1.06783828377598    2.45376049427914    7.87035734500771    7.87035734500771
+         3       -0.00149837625869552    2.04088095271762    7.98366802903449    7.98366802903449
+         4         -0.957724336372082    3.13140198250609    7.77237038240272    7.98366802903449
+         5          -2.68422738595895    2.65882621784089    8.05603052625749    8.05603052625749
+        96           8.10467717977034    8.10612486643051    8.10621358943975    8.10621358943975
+        97           8.09046948073204    8.10562504769229    8.10621358943371    8.10621358943975
+        98           8.10449178830686    8.10615169523829     8.1062135894167    8.10621358943975
+        99           8.09851787964769       8.10595141302    8.10621358932586    8.10621358943975
+       100           8.10481295141074    8.10613474803216    8.10621358943163    8.10621358943975
+
+All PSO history validation tests passed.
+
+testTerrainHeight
+Expected height: 0.13682462
+Actual height:   0.13682462
+     <strong>X</strong>       <strong>Y</strong>        <strong>TerrainHeight</strong>   
+    <strong>____</strong>    <strong>____</strong>    <strong>__________________</strong>
+
+     2.5     2.5    0.0327096956119199
+     5.5     5.5      0.33554927562591
+    10.5    10.5    0.0797754024177188
+    15.5    15.5    0.0354716722567065
+
+All terrain interpolation tests passed.
+All additional interpolation tests passed.
+testEnergyConsumption
+    <strong>Trajectory</strong>        <strong>Distance</strong>              <strong>Time</strong>               <strong>Energy</strong>           <strong>NormalizedEC</strong>   
+    <strong>__________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>_________________</strong>
+
+        1                       10                   1                  20    0.176528626217121
+        2          14.142135623731     1.4142135623731    28.2842712474619    0.249649177343343
+        3         22.3606797749979    2.23606797749979    44.7213595499958    0.394730008196135
+
+All energy consumption validation tests passed.
+testFlightRisk
+    <strong>Trajectory</strong>    <strong>ER</strong>    <strong>HAR</strong>    <strong>TotalRisk</strong>      <strong>NormalizedFRE</strong>  
+    <strong>__________</strong>    <strong>__</strong>    <strong>___</strong>    <strong>_________</strong>    <strong>_________________</strong>
+
+        1          4     0         4        0.173913043478261
+        2          4     2         6        0.260869565217391
+        3         20     0        20        0.869565217391304
+        4         20     2        22        0.956521739130435
+
+All flight risk validation tests passed.
+testAreaImportance
+    <strong>Trajectory</strong>    <strong>TotalSAI</strong>    <strong>NormalizedSAI</strong>
+    <strong>__________</strong>    <strong>________</strong>    <strong>_____________</strong>
+
+        1            48            0.4     
+        2            84            0.7     
+        3           120              1     
+        4             0              0     
+
+All SAI validation tests passed.
+testObjFunction
+    <strong>Test</strong>           <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>           <strong>Fobj</strong>        
+    <strong>____</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___________________</strong>
+
+     1      0.176528626217121    0.173913043478261      1       0.649558330304618
+     2      0.249649177343343    0.173913043478261      1       0.576437779178396
+     3      0.176528626217121    0.869565217391304      1     -0.0460938436084255
+     4      0.176528626217121    0.173913043478261    0.4       0.049558330304618
+     5      0.176528626217121    0.173913043478261      0      -0.350441669695382
+
+All objective function validation tests passed.
+
+testAerialConstraint
+Reference terrain height: 0.33554928
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>AC</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          0           0
+     4          2         -20
+     5          0           0
+
+All aerial constraint validation tests passed.
+testRestrictedAreaConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>RAC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          1         -10
+     5          0           0
+
+All restricted area constraint validation tests passed.
+testTurningAngleConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>TAC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          0           0
+     3          0           0
+     4          1         -10
+     5          2         -20
+     6          1         -10
+     7          0           0
+     8          0           0
+
+All turning angle constraint validation tests passed.
+testOperationalAreaconstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>OAC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          1         -10
+     5          0           0
+
+All operational area constraint tests passed.
+testCoverageRangeConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CRC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          0           0
+
+All coverage range constraint validation tests passed.
+testCollisionAvoidanceConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CA</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          1         -10
+     6          2         -20
+     7          0           0
+
+All collision avoidance constraint validation tests passed.
+
+testConstraintFunction
+    <strong>Test</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>     <strong>Fconst</strong>    <strong>Expected</strong>
+    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>______</strong>    <strong>________</strong>
+
+     1        0      0      0      0      0      0        0          0  
+     2      -10      0      0      0      0      0      -10        -10  
+     3        0    -10    -10      0      0      0      -20        -20  
+     4      -20      0    -10      0      0      0      -30        -30  
+     5      -10    -10    -10    -10    -10    -10      -60        -60  
+     6      -20    -10    -20    -10    -20    -20     -100       -100  
+
+All combined constraint penalty tests passed.
+testDynamicFunction
+Baseline objective: 0.64955833
+    <strong>Test</strong>          <strong>Fobj</strong>           <strong>Fconst</strong>          <strong>Fdyn</strong>               <strong>Expected</strong>     
+    <strong>____</strong>    <strong>_________________</strong>    <strong>______</strong>    <strong>_________________</strong>    <strong>_________________</strong>
+
+     1      0.649558330304618        0     0.649558330304618    0.649558330304618
+     2      0.649558330304618      -10     -9.35044166969538    -9.35044166969538
+     3      0.649558330304618      -20     -19.3504416696954    -19.3504416696954
+     4      0.649558330304618      -30     -29.3504416696954    -29.3504416696954
+     5      0.649558330304618      -60     -59.3504416696954    -59.3504416696954
+     6      0.649558330304618     -100     -99.3504416696954    -99.3504416696954
+
+All dynamic function validation tests passed.
+testBresenhamLine
+All Bresenham line validation tests passed.
+testIntegratedEvaluation
+             <strong>Case</strong>                     <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>            <strong>Fobj</strong>            <strong>Fconst</strong>           <strong>Fdyn</strong>        
+    <strong>_______________________</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___________________</strong>    <strong>______</strong>    <strong>___________________</strong>
+
+    {'Baseline'           }    0.176528626217121    0.173913043478261     1        0      0      0      0      0      0      0.649558330304618       0        0.649558330304618
+    {'High risk'          }    0.176528626217121    0.869565217391304     1        0      0      0      0      0      0    -0.0460938436084255       0      -0.0460938436084255
+    {'Multiple violations'}    0.176528626217121    0.173913043478261     1      -30    -10      0      0    -10    -10      0.649558330304618     -60        -59.3504416696954
+    {'Turn and altitude'  }    0.178639384199004    0.221739130434783     1        0      0    -10    -10      0      0      0.599621485366214     -20        -19.4003785146338
+
+All fixed-scenario integration tests passed.
+
+diary off

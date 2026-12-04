@@ -1,0 +1,52 @@
+Reference terrain height: 0.33554928
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>AC</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          0           0
+     4          2         -20
+     5          0           0
+
+All aerial constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAerialConstraint
+Reference terrain height: 0.33554928
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>AC</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          0           0
+     4          2         -20
+     5          0           0
+
+All aerial constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAerialConstraint
+Reference terrain height: 0.33554928
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>AC</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          0           0
+     4          2         -20
+     5          0           0
+
+All aerial constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAerialConstraint
+Reference terrain height: 0.33554928
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>AC</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          0           0
+     4          2         -20
+     5          0           0
+
+All aerial constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAerialConstraint

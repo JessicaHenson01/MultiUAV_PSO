@@ -1,0 +1,40 @@
+    <strong>Trajectory</strong>        <strong>Distance</strong>              <strong>Time</strong>               <strong>Energy</strong>           <strong>NormalizedEC</strong>   
+    <strong>__________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>_________________</strong>
+
+        1                       10                   1                  20    0.176528626217121
+        2          14.142135623731     1.4142135623731    28.2842712474619    0.249649177343343
+        3         22.3606797749979    2.23606797749979    44.7213595499958    0.394730008196135
+
+All energy consumption validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testEnergyConsumption
+    <strong>Trajectory</strong>        <strong>Distance</strong>              <strong>Time</strong>               <strong>Energy</strong>           <strong>NormalizedEC</strong>   
+    <strong>__________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>_________________</strong>
+
+        1                       10                   1                  20    0.176528626217121
+        2          14.142135623731     1.4142135623731    28.2842712474619    0.249649177343343
+        3         22.3606797749979    2.23606797749979    44.7213595499958    0.394730008196135
+
+All energy consumption validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testEnergyConsumption
+    <strong>Trajectory</strong>        <strong>Distance</strong>              <strong>Time</strong>               <strong>Energy</strong>           <strong>NormalizedEC</strong>   
+    <strong>__________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>_________________</strong>
+
+        1                       10                   1                  20    0.176528626217121
+        2          14.142135623731     1.4142135623731    28.2842712474619    0.249649177343343
+        3         22.3606797749979    2.23606797749979    44.7213595499958    0.394730008196135
+
+All energy consumption validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testEnergyConsumption
+    <strong>Trajectory</strong>        <strong>Distance</strong>              <strong>Time</strong>               <strong>Energy</strong>           <strong>NormalizedEC</strong>   
+    <strong>__________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>_________________</strong>
+
+        1                       10                   1                  20    0.176528626217121
+        2          14.142135623731     1.4142135623731    28.2842712474619    0.249649177343343
+        3         22.3606797749979    2.23606797749979    44.7213595499958    0.394730008196135
+
+All energy consumption validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testEnergyConsumption

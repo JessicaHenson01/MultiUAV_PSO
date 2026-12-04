@@ -1,0 +1,56 @@
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CA</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          1         -10
+     6          2         -20
+     7          0           0
+
+All collision avoidance constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCollisionAvoidanceConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CA</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          1         -10
+     6          2         -20
+     7          0           0
+
+All collision avoidance constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCollisionAvoidanceConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CA</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          1         -10
+     6          2         -20
+     7          0           0
+
+All collision avoidance constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCollisionAvoidanceConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CA</strong> 
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          1         -10
+     6          2         -20
+     7          0           0
+
+All collision avoidance constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCollisionAvoidanceConstraint

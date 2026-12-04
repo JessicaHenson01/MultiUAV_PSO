@@ -1,0 +1,52 @@
+
+Conventional PSO
+Best x: 0.00000138
+Best y: 0.00000052
+Best fitness: -0.00000000
+
+Modified PSO
+Best x: -0.00101034
+Best y: -0.00351012
+Best fitness: -0.00001334
+All PSO validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testPSO
+
+Conventional PSO
+Best x: 0.00000138
+Best y: 0.00000052
+Best fitness: -0.00000000
+
+Modified PSO
+Best x: -0.00101034
+Best y: -0.00351012
+Best fitness: -0.00001334
+All PSO validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testPSO
+
+Conventional PSO
+Best x: 0.00000138
+Best y: 0.00000052
+Best fitness: -0.00000000
+
+Modified PSO
+Best x: -0.00101034
+Best y: -0.00351012
+Best fitness: -0.00001334
+All PSO validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testPSO
+
+Conventional PSO
+Best x: 0.00000138
+Best y: 0.00000052
+Best fitness: -0.00000000
+
+Modified PSO
+Best x: -0.00101034
+Best y: -0.00351012
+Best fitness: -0.00001334
+All PSO validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testPSO

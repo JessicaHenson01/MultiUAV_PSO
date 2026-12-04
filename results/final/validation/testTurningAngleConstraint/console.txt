@@ -1,0 +1,60 @@
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>TAC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          0           0
+     3          0           0
+     4          1         -10
+     5          2         -20
+     6          1         -10
+     7          0           0
+     8          0           0
+
+All turning angle constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testTurningAngleConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>TAC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          0           0
+     3          0           0
+     4          1         -10
+     5          2         -20
+     6          1         -10
+     7          0           0
+     8          0           0
+
+All turning angle constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testTurningAngleConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>TAC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          0           0
+     3          0           0
+     4          1         -10
+     5          2         -20
+     6          1         -10
+     7          0           0
+     8          0           0
+
+All turning angle constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testTurningAngleConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>TAC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          0           0
+     3          0           0
+     4          1         -10
+     5          2         -20
+     6          1         -10
+     7          0           0
+     8          0           0
+
+All turning angle constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testTurningAngleConstraint

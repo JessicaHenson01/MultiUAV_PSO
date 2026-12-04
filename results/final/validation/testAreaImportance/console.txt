@@ -1,0 +1,44 @@
+    <strong>Trajectory</strong>    <strong>TotalSAI</strong>    <strong>NormalizedSAI</strong>
+    <strong>__________</strong>    <strong>________</strong>    <strong>_____________</strong>
+
+        1            48            0.4     
+        2            84            0.7     
+        3           120              1     
+        4             0              0     
+
+All SAI validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAreaImportance
+    <strong>Trajectory</strong>    <strong>TotalSAI</strong>    <strong>NormalizedSAI</strong>
+    <strong>__________</strong>    <strong>________</strong>    <strong>_____________</strong>
+
+        1            48            0.4     
+        2            84            0.7     
+        3           120              1     
+        4             0              0     
+
+All SAI validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAreaImportance
+    <strong>Trajectory</strong>    <strong>TotalSAI</strong>    <strong>NormalizedSAI</strong>
+    <strong>__________</strong>    <strong>________</strong>    <strong>_____________</strong>
+
+        1            48            0.4     
+        2            84            0.7     
+        3           120              1     
+        4             0              0     
+
+All SAI validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAreaImportance
+    <strong>Trajectory</strong>    <strong>TotalSAI</strong>    <strong>NormalizedSAI</strong>
+    <strong>__________</strong>    <strong>________</strong>    <strong>_____________</strong>
+
+        1            48            0.4     
+        2            84            0.7     
+        3           120              1     
+        4             0              0     
+
+All SAI validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testAreaImportance

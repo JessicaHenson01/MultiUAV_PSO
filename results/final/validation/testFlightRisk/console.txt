@@ -1,0 +1,44 @@
+    <strong>Trajectory</strong>    <strong>ER</strong>    <strong>HAR</strong>    <strong>TotalRisk</strong>      <strong>NormalizedFRE</strong>  
+    <strong>__________</strong>    <strong>__</strong>    <strong>___</strong>    <strong>_________</strong>    <strong>_________________</strong>
+
+        1          4     0         4        0.173913043478261
+        2          4     2         6        0.260869565217391
+        3         20     0        20        0.869565217391304
+        4         20     2        22        0.956521739130435
+
+All flight risk validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testFlightRisk
+    <strong>Trajectory</strong>    <strong>ER</strong>    <strong>HAR</strong>    <strong>TotalRisk</strong>      <strong>NormalizedFRE</strong>  
+    <strong>__________</strong>    <strong>__</strong>    <strong>___</strong>    <strong>_________</strong>    <strong>_________________</strong>
+
+        1          4     0         4        0.173913043478261
+        2          4     2         6        0.260869565217391
+        3         20     0        20        0.869565217391304
+        4         20     2        22        0.956521739130435
+
+All flight risk validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testFlightRisk
+    <strong>Trajectory</strong>    <strong>ER</strong>    <strong>HAR</strong>    <strong>TotalRisk</strong>      <strong>NormalizedFRE</strong>  
+    <strong>__________</strong>    <strong>__</strong>    <strong>___</strong>    <strong>_________</strong>    <strong>_________________</strong>
+
+        1          4     0         4        0.173913043478261
+        2          4     2         6        0.260869565217391
+        3         20     0        20        0.869565217391304
+        4         20     2        22        0.956521739130435
+
+All flight risk validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testFlightRisk
+    <strong>Trajectory</strong>    <strong>ER</strong>    <strong>HAR</strong>    <strong>TotalRisk</strong>      <strong>NormalizedFRE</strong>  
+    <strong>__________</strong>    <strong>__</strong>    <strong>___</strong>    <strong>_________</strong>    <strong>_________________</strong>
+
+        1          4     0         4        0.173913043478261
+        2          4     2         6        0.260869565217391
+        3         20     0        20        0.869565217391304
+        4         20     2        22        0.956521739130435
+
+All flight risk validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testFlightRisk

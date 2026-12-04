@@ -1,0 +1,245 @@
+Environment initialized successfully.
+Grid size: 20 x 20
+Max terrain height: 1.2000
+Min terrain height: 0.0081
+Number of terrain samples: 40000
+Multi-UAV PSO Simulation
+             gridSize: [20 20]
+            spaceSize: [20 20 1.5]
+             cellSize: 50
+              numUAVs: 3
+         numWaypoints: 8
+            unitPower: 20
+             uavSpeed: 10
+          minSafeDist: 0.2
+         numParticles: 32
+        maxIterations: 100
+             standard: [1×1 struct]
+             modified: [1×1 struct]
+        particleSweep: [1×6 double]
+             SAIRange: [4 10]
+            riskRange: [1 5]
+                 seed: 0
+      experimentSeeds: [1×10 double]
+            numTrials: 10
+      benchmarkTarget: 8
+      numTerrainPeaks: 10
+    terrainResolution: 200
+     maxTerrainHeight: 1.2
+        terrainCenter: [10×2 double]
+                gamma: [10×1 double]
+                  eta: 1
+                phiER: 1
+               phiHAR: 1
+              SAIHigh: 10
+            SAIMedium: 7
+               SAILow: 4
+         SAIEdgeWidth: 5
+       SAIMiddleWidth: 1
+     numCoverageCells: 4
+                   w1: 1
+                   w2: 1
+                   w3: 1
+       SAIWeightSweep: [1 2 3 4 5 6]
+              penalty: -10
+
+All environment validation tests passed.
+
+Environmental Risk Map
+Minimum risk: 1.00
+Maximum risk: 5.00
+Average risk: 2.9625
+All environmental risk validation tests passed.
+
+Surveillance Area Importance Map
+Minimum SAI: 4.00
+Maximum SAI: 10.00
+Average SAI: 8.7700
+Total SAI: 3508.00
+All SAI map validation tests passed.
+Saved 3 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/demoEnvironment
+Environment initialized successfully.
+Grid size: 20 x 20
+Max terrain height: 1.2000
+Min terrain height: 0.0081
+Number of terrain samples: 40000
+Multi-UAV PSO Simulation
+             gridSize: [20 20]
+            spaceSize: [20 20 1.5]
+             cellSize: 50
+              numUAVs: 3
+         numWaypoints: 8
+            unitPower: 20
+             uavSpeed: 10
+          minSafeDist: 0.2
+         numParticles: 32
+        maxIterations: 100
+             standard: [1×1 struct]
+             modified: [1×1 struct]
+        particleSweep: [1×6 double]
+             SAIRange: [4 10]
+            riskRange: [1 5]
+                 seed: 0
+      experimentSeeds: [1×10 double]
+            numTrials: 10
+      benchmarkTarget: 8
+      numTerrainPeaks: 10
+    terrainResolution: 200
+     maxTerrainHeight: 1.2
+        terrainCenter: [10×2 double]
+                gamma: [10×1 double]
+                  eta: 1
+                phiER: 1
+               phiHAR: 1
+              SAIHigh: 10
+            SAIMedium: 7
+               SAILow: 4
+         SAIEdgeWidth: 5
+       SAIMiddleWidth: 1
+     numCoverageCells: 4
+                   w1: 1
+                   w2: 1
+                   w3: 1
+       SAIWeightSweep: [1 2 3 4 5 6]
+              penalty: -10
+
+All environment validation tests passed.
+
+Environmental Risk Map
+Minimum risk: 1.00
+Maximum risk: 5.00
+Average risk: 2.9625
+All environmental risk validation tests passed.
+
+Surveillance Area Importance Map
+Minimum SAI: 4.00
+Maximum SAI: 10.00
+Average SAI: 8.7700
+Total SAI: 3508.00
+All SAI map validation tests passed.
+Saved 3 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/demoEnvironment
+Environment initialized successfully.
+Grid size: 20 x 20
+Max terrain height: 1.2000
+Min terrain height: 0.0081
+Number of terrain samples: 40000
+Multi-UAV PSO Simulation
+             gridSize: [20 20]
+            spaceSize: [20 20 1.5]
+             cellSize: 50
+              numUAVs: 3
+         numWaypoints: 8
+            unitPower: 20
+             uavSpeed: 10
+          minSafeDist: 0.2
+         numParticles: 32
+        maxIterations: 100
+             standard: [1×1 struct]
+             modified: [1×1 struct]
+        particleSweep: [1×6 double]
+             SAIRange: [4 10]
+            riskRange: [1 5]
+                 seed: 0
+      experimentSeeds: [1×10 double]
+            numTrials: 10
+      benchmarkTarget: 8
+      numTerrainPeaks: 10
+    terrainResolution: 200
+     maxTerrainHeight: 1.2
+        terrainCenter: [10×2 double]
+                gamma: [10×1 double]
+                  eta: 1
+                phiER: 1
+               phiHAR: 1
+              SAIHigh: 10
+            SAIMedium: 7
+               SAILow: 4
+         SAIEdgeWidth: 5
+       SAIMiddleWidth: 1
+     numCoverageCells: 4
+                   w1: 1
+                   w2: 1
+                   w3: 1
+       SAIWeightSweep: [1 2 3 4 5 6]
+              penalty: -10
+
+All environment validation tests passed.
+
+Environmental Risk Map
+Minimum risk: 1.00
+Maximum risk: 5.00
+Average risk: 2.9625
+All environmental risk validation tests passed.
+
+Surveillance Area Importance Map
+Minimum SAI: 4.00
+Maximum SAI: 10.00
+Average SAI: 8.7700
+Total SAI: 3508.00
+All SAI map validation tests passed.
+Saved 3 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/demoEnvironment
+Environment initialized successfully.
+Grid size: 20 x 20
+Max terrain height: 1.2000
+Min terrain height: 0.0081
+Number of terrain samples: 40000
+Multi-UAV PSO Simulation
+             gridSize: [20 20]
+            spaceSize: [20 20 1.5]
+             cellSize: 50
+              numUAVs: 4
+         numWaypoints: 8
+            unitPower: 20
+             uavSpeed: 10
+          minSafeDist: 0.2
+         numParticles: 32
+        maxIterations: 100
+             standard: [1×1 struct]
+             modified: [1×1 struct]
+        particleSweep: [32 64 128 150 256 512]
+                 seed: 0
+      experimentSeeds: [0 1 2 3 4 5 6 7 8 9]
+            numTrials: 10
+      benchmarkTarget: 8
+      numTerrainPeaks: 10
+    terrainResolution: 200
+     maxTerrainHeight: 1.2
+        terrainCenter: [10×2 double]
+                gamma: [10×1 double]
+            riskRange: [1 5]
+                  eta: 1
+                phiER: 1
+               phiHAR: 1
+             SAIRange: [4 10]
+              SAIHigh: 10
+            SAIMedium: 7
+               SAILow: 4
+         SAIEdgeWidth: 5
+       SAIMiddleWidth: 1
+     numCoverageCells: 4
+                   w1: 1
+                   w2: 1
+                   w3: 1
+       SAIWeightSweep: [1 2 3 4 5 6]
+              penalty: -10
+      maxTurnAngleDeg: 90
+
+All environment validation tests passed.
+
+Environmental Risk Map
+Minimum risk: 1.00
+Maximum risk: 5.00
+Average risk: 2.9625
+All environmental risk validation tests passed.
+
+Surveillance Area Importance Map
+Minimum SAI: 4.00
+Maximum SAI: 10.00
+Average SAI: 8.7700
+Total SAI: 3508.00
+All SAI map validation tests passed.
+Saved 3 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/demoEnvironment

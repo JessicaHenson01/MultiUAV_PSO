@@ -1,0 +1,37 @@
+
+experimentParticlePopulation
+
+Population: 32 particles
+
+Population: 64 particles
+
+Population: 128 particles
+
+Population: 150 particles
+
+Population: 256 particles
+
+Population: 512 particles
+    <strong>Particles</strong>         <strong>Algorithm</strong>          <strong>MeanFinalFitness</strong>      <strong>StdFinalFitness</strong>           <strong>MeanSeconds</strong>           <strong>MedianSeconds</strong>       <strong>MeanFitnessEvaluations</strong>    <strong>TargetHits</strong>    <strong>MedianFirstHit</strong>     <strong>MeanOptimalityGap</strong>  
+    <strong>_________</strong>    <strong>____________________</strong>    <strong>________________</strong>    <strong>____________________</strong>    <strong>___________________</strong>    <strong>___________________</strong>    <strong>______________________</strong>    <strong>__________</strong>    <strong>______________</strong>    <strong>____________________</strong>
+
+        32       {'Conventional PSO'}    8.10621358941377    5.81324635864515e-11    0.00197765833333333    0.00191683333333333             3232                 10             3.5           2.6324720181492e-11
+        64       {'Conventional PSO'}    8.10621358944017    2.45886751814156e-12    0.00380293333333333    0.00377120833333333             6464                 10             1.5              8.5300655428e-13
+       128       {'Conventional PSO'}    8.10621358944151    1.02991376223276e-12              0.0054519    0.00482316666666667            12928                 10               1          2.06057393370429e-14
+       150       {'Conventional PSO'}    8.10621358944198    4.26166068431517e-13           0.0050583875           0.0050585625            15150                 10               1                             0
+       256       {'Conventional PSO'}    8.10621358944208    4.33916544780119e-13    0.00819004166666667    0.00819027083333333            25856                 10               1                             0
+       512       {'Conventional PSO'}    8.10621358944229    5.41910158282972e-14     0.0162582166666667     0.0162936041666667            51712                 10               1                             0
+        32       {'Modified PSO'    }      8.106195656537    1.72076427703106e-05    0.00194012916666667            0.001900125             3232                 10               5          1.79329029972308e-05
+        64       {'Modified PSO'    }    8.10620717744692    1.37750567200332e-05    0.00375315416666667    0.00362910416666667             6464                 10             2.5           6.4119930776485e-06
+       128       {'Modified PSO'    }     8.1062124277309    1.45771870634789e-06    0.00545545833333333    0.00459414583333333            12928                 10             1.5          1.16170910189339e-06
+       150       {'Modified PSO'    }    8.10621152611455    2.60291556854728e-06           0.0050081125           0.0049731875            15150                 10             1.5          2.06332545094057e-06
+       256       {'Modified PSO'    }    8.10621346100191    1.89781067378806e-07    0.00824422083333333    0.00821770833333333            25856                 10               1          1.28438088253802e-07
+       512       {'Modified PSO'    }    8.10621349578813    7.45911349502694e-08     0.0160435166666667            0.016030375            51712                 10               1          9.36518732785885e-08
+
+Completed 120 optimization runs. All consistency checks passed.
+
+saveExperimentFigures('results/final/E02_ParticlePopulation');
+Saved 4 figures to:
+results/final/E02_ParticlePopulation
+
+diary off

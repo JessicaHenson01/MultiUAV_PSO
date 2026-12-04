@@ -1,0 +1,44 @@
+             <strong>Case</strong>                     <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>            <strong>Fobj</strong>            <strong>Fconst</strong>           <strong>Fdyn</strong>        
+    <strong>_______________________</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___________________</strong>    <strong>______</strong>    <strong>___________________</strong>
+
+    {'Baseline'           }    0.176528626217121    0.173913043478261     1        0      0      0      0      0      0      0.649558330304618       0        0.649558330304618
+    {'High risk'          }    0.176528626217121    0.869565217391304     1        0      0      0      0      0      0    -0.0460938436084255       0      -0.0460938436084255
+    {'Multiple violations'}    0.176528626217121    0.173913043478261     1      -30    -10      0      0    -10    -10      0.649558330304618     -60        -59.3504416696954
+    {'Turn and altitude'  }    0.178639384199004    0.221739130434783     1        0      0    -10    -10      0      0      0.599621485366214     -20        -19.4003785146338
+
+All fixed-scenario integration tests passed.
+Saved 2 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testIntegratedEvaluation
+             <strong>Case</strong>                     <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>            <strong>Fobj</strong>            <strong>Fconst</strong>           <strong>Fdyn</strong>        
+    <strong>_______________________</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___________________</strong>    <strong>______</strong>    <strong>___________________</strong>
+
+    {'Baseline'           }    0.176528626217121    0.173913043478261     1        0      0      0      0      0      0      0.649558330304618       0        0.649558330304618
+    {'High risk'          }    0.176528626217121    0.869565217391304     1        0      0      0      0      0      0    -0.0460938436084255       0      -0.0460938436084255
+    {'Multiple violations'}    0.176528626217121    0.173913043478261     1      -30    -10      0      0    -10    -10      0.649558330304618     -60        -59.3504416696954
+    {'Turn and altitude'  }    0.178639384199004    0.221739130434783     1        0      0    -10    -10      0      0      0.599621485366214     -20        -19.4003785146338
+
+All fixed-scenario integration tests passed.
+Saved 2 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testIntegratedEvaluation
+             <strong>Case</strong>                     <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>            <strong>Fobj</strong>            <strong>Fconst</strong>           <strong>Fdyn</strong>        
+    <strong>_______________________</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___________________</strong>    <strong>______</strong>    <strong>___________________</strong>
+
+    {'Baseline'           }    0.176528626217121    0.173913043478261     1        0      0      0      0      0      0      0.649558330304618       0        0.649558330304618
+    {'High risk'          }    0.176528626217121    0.869565217391304     1        0      0      0      0      0      0    -0.0460938436084255       0      -0.0460938436084255
+    {'Multiple violations'}    0.176528626217121    0.173913043478261     1      -30    -10      0      0    -10    -10      0.649558330304618     -60        -59.3504416696954
+    {'Turn and altitude'  }    0.178639384199004    0.221739130434783     1        0      0    -10    -10      0      0      0.599621485366214     -20        -19.4003785146338
+
+All fixed-scenario integration tests passed.
+Saved 2 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testIntegratedEvaluation
+             <strong>Case</strong>                     <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>            <strong>Fobj</strong>            <strong>Fconst</strong>           <strong>Fdyn</strong>        
+    <strong>_______________________</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___________________</strong>    <strong>______</strong>    <strong>___________________</strong>
+
+    {'Baseline'           }    0.176528626217121    0.173913043478261     1        0      0      0      0      0      0      0.649558330304618       0        0.649558330304618
+    {'High risk'          }    0.176528626217121    0.869565217391304     1        0      0      0      0      0      0    -0.0460938436084255       0      -0.0460938436084255
+    {'Multiple violations'}    0.176528626217121    0.173913043478261     1      -30    -10      0      0    -10    -10      0.649558330304618     -60        -59.3504416696954
+    {'Turn and altitude'  }    0.178639384199004    0.221739130434783     1        0      0    -10    -10      0      0      0.599621485366214     -20        -19.4003785146338
+
+All fixed-scenario integration tests passed.
+Saved 2 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testIntegratedEvaluation

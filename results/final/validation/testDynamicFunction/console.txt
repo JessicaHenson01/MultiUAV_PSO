@@ -1,0 +1,56 @@
+Baseline objective: 0.64955833
+    <strong>Test</strong>          <strong>Fobj</strong>           <strong>Fconst</strong>          <strong>Fdyn</strong>               <strong>Expected</strong>     
+    <strong>____</strong>    <strong>_________________</strong>    <strong>______</strong>    <strong>_________________</strong>    <strong>_________________</strong>
+
+     1      0.649558330304618        0     0.649558330304618    0.649558330304618
+     2      0.649558330304618      -10     -9.35044166969538    -9.35044166969538
+     3      0.649558330304618      -20     -19.3504416696954    -19.3504416696954
+     4      0.649558330304618      -30     -29.3504416696954    -29.3504416696954
+     5      0.649558330304618      -60     -59.3504416696954    -59.3504416696954
+     6      0.649558330304618     -100     -99.3504416696954    -99.3504416696954
+
+All dynamic function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testDynamicFunction
+Baseline objective: 0.64955833
+    <strong>Test</strong>          <strong>Fobj</strong>           <strong>Fconst</strong>          <strong>Fdyn</strong>               <strong>Expected</strong>     
+    <strong>____</strong>    <strong>_________________</strong>    <strong>______</strong>    <strong>_________________</strong>    <strong>_________________</strong>
+
+     1      0.649558330304618        0     0.649558330304618    0.649558330304618
+     2      0.649558330304618      -10     -9.35044166969538    -9.35044166969538
+     3      0.649558330304618      -20     -19.3504416696954    -19.3504416696954
+     4      0.649558330304618      -30     -29.3504416696954    -29.3504416696954
+     5      0.649558330304618      -60     -59.3504416696954    -59.3504416696954
+     6      0.649558330304618     -100     -99.3504416696954    -99.3504416696954
+
+All dynamic function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testDynamicFunction
+Baseline objective: 0.64955833
+    <strong>Test</strong>          <strong>Fobj</strong>           <strong>Fconst</strong>          <strong>Fdyn</strong>               <strong>Expected</strong>     
+    <strong>____</strong>    <strong>_________________</strong>    <strong>______</strong>    <strong>_________________</strong>    <strong>_________________</strong>
+
+     1      0.649558330304618        0     0.649558330304618    0.649558330304618
+     2      0.649558330304618      -10     -9.35044166969538    -9.35044166969538
+     3      0.649558330304618      -20     -19.3504416696954    -19.3504416696954
+     4      0.649558330304618      -30     -29.3504416696954    -29.3504416696954
+     5      0.649558330304618      -60     -59.3504416696954    -59.3504416696954
+     6      0.649558330304618     -100     -99.3504416696954    -99.3504416696954
+
+All dynamic function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testDynamicFunction
+Baseline objective: 0.64955833
+    <strong>Test</strong>          <strong>Fobj</strong>           <strong>Fconst</strong>          <strong>Fdyn</strong>               <strong>Expected</strong>     
+    <strong>____</strong>    <strong>_________________</strong>    <strong>______</strong>    <strong>_________________</strong>    <strong>_________________</strong>
+
+     1      0.649558330304618        0     0.649558330304618    0.649558330304618
+     2      0.649558330304618      -10     -9.35044166969538    -9.35044166969538
+     3      0.649558330304618      -20     -19.3504416696954    -19.3504416696954
+     4      0.649558330304618      -30     -29.3504416696954    -29.3504416696954
+     5      0.649558330304618      -60     -59.3504416696954    -59.3504416696954
+     6      0.649558330304618     -100     -99.3504416696954    -99.3504416696954
+
+All dynamic function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testDynamicFunction

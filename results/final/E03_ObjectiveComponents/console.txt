@@ -1,0 +1,19 @@
+
+experimentObjectiveComponents
+         <strong>Case</strong>         <strong>RiskLevel</strong>    <strong>SAILevel</strong>           <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>      <strong>ECContribution</strong>       <strong>FREContribution</strong>      <strong>SAIContribution</strong>           <strong>Fobj</strong>        
+    <strong>______________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>__________________</strong>    <strong>__________________</strong>    <strong>_______________</strong>    <strong>___________________</strong>
+
+    {'Baseline'  }        1           10       0.176528626217121    0.173913043478261      1     -0.176528626217121    -0.173913043478261            1            0.649558330304618
+    {'Long path' }        1           10       0.249649177343343    0.173913043478261      1     -0.249649177343343    -0.173913043478261            1            0.576437779178396
+    {'High risk' }        5           10       0.176528626217121    0.869565217391304      1     -0.176528626217121    -0.869565217391304            1          -0.0460938436084255
+    {'Low SAI'   }        1            4       0.176528626217121    0.173913043478261    0.4     -0.176528626217121    -0.173913043478261          0.4            0.049558330304618
+    {'Medium SAI'}        1            7       0.176528626217121    0.173913043478261    0.7     -0.176528626217121    -0.173913043478261          0.7            0.349558330304618
+    {'Covered'   }        1            0       0.176528626217121    0.173913043478261      0     -0.176528626217121    -0.173913043478261            0           -0.350441669695382
+
+All fixed-scenario objective component checks passed.
+
+saveExperimentFigures('results/final/E03_ObjectiveComponents');
+Saved 2 figures to:
+results/final/E03_ObjectiveComponents
+
+diary off

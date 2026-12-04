@@ -1,0 +1,52 @@
+    <strong>Test</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>     <strong>Fconst</strong>    <strong>Expected</strong>
+    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>______</strong>    <strong>________</strong>
+
+     1        0      0      0      0      0      0        0          0  
+     2      -10      0      0      0      0      0      -10        -10  
+     3        0    -10    -10      0      0      0      -20        -20  
+     4      -20      0    -10      0      0      0      -30        -30  
+     5      -10    -10    -10    -10    -10    -10      -60        -60  
+     6      -20    -10    -20    -10    -20    -20     -100       -100  
+
+All combined constraint penalty tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testConstraintFunction
+    <strong>Test</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>     <strong>Fconst</strong>    <strong>Expected</strong>
+    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>______</strong>    <strong>________</strong>
+
+     1        0      0      0      0      0      0        0          0  
+     2      -10      0      0      0      0      0      -10        -10  
+     3        0    -10    -10      0      0      0      -20        -20  
+     4      -20      0    -10      0      0      0      -30        -30  
+     5      -10    -10    -10    -10    -10    -10      -60        -60  
+     6      -20    -10    -20    -10    -20    -20     -100       -100  
+
+All combined constraint penalty tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testConstraintFunction
+    <strong>Test</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>     <strong>Fconst</strong>    <strong>Expected</strong>
+    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>______</strong>    <strong>________</strong>
+
+     1        0      0      0      0      0      0        0          0  
+     2      -10      0      0      0      0      0      -10        -10  
+     3        0    -10    -10      0      0      0      -20        -20  
+     4      -20      0    -10      0      0      0      -30        -30  
+     5      -10    -10    -10    -10    -10    -10      -60        -60  
+     6      -20    -10    -20    -10    -20    -20     -100       -100  
+
+All combined constraint penalty tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testConstraintFunction
+    <strong>Test</strong>    <strong>AC</strong>     <strong>RAC</strong>    <strong>TAC</strong>    <strong>OAC</strong>    <strong>CRC</strong>    <strong>CA</strong>     <strong>Fconst</strong>    <strong>Expected</strong>
+    <strong>____</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>___</strong>    <strong>______</strong>    <strong>________</strong>
+
+     1        0      0      0      0      0      0        0          0  
+     2      -10      0      0      0      0      0      -10        -10  
+     3        0    -10    -10      0      0      0      -20        -20  
+     4      -20      0    -10      0      0      0      -30        -30  
+     5      -10    -10    -10    -10    -10    -10      -60        -60  
+     6      -20    -10    -20    -10    -20    -20     -100       -100  
+
+All combined constraint penalty tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testConstraintFunction

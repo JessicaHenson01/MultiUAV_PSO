@@ -1,0 +1,52 @@
+Expected height: 0.13682462
+Actual height:   0.13682462
+     <strong>X</strong>       <strong>Y</strong>        <strong>TerrainHeight</strong>   
+    <strong>____</strong>    <strong>____</strong>    <strong>__________________</strong>
+
+     2.5     2.5    0.0327096956119199
+     5.5     5.5      0.33554927562591
+    10.5    10.5    0.0797754024177188
+    15.5    15.5    0.0354716722567065
+
+All terrain interpolation tests passed.
+All additional interpolation tests passed.
+FAILED: Unrecognized method, property, or field 'Number' for class 'matlab.graphics.GraphicsPlaceholder'.
+Expected height: 0.13682462
+Actual height:   0.13682462
+     <strong>X</strong>       <strong>Y</strong>        <strong>TerrainHeight</strong>   
+    <strong>____</strong>    <strong>____</strong>    <strong>__________________</strong>
+
+     2.5     2.5    0.0327096956119199
+     5.5     5.5      0.33554927562591
+    10.5    10.5    0.0797754024177188
+    15.5    15.5    0.0354716722567065
+
+All terrain interpolation tests passed.
+All additional interpolation tests passed.
+No figures to save.
+Expected height: 0.13682462
+Actual height:   0.13682462
+     <strong>X</strong>       <strong>Y</strong>        <strong>TerrainHeight</strong>   
+    <strong>____</strong>    <strong>____</strong>    <strong>__________________</strong>
+
+     2.5     2.5    0.0327096956119199
+     5.5     5.5      0.33554927562591
+    10.5    10.5    0.0797754024177188
+    15.5    15.5    0.0354716722567065
+
+All terrain interpolation tests passed.
+All additional interpolation tests passed.
+No figures to save.
+Expected height: 0.13682462
+Actual height:   0.13682462
+     <strong>X</strong>       <strong>Y</strong>        <strong>TerrainHeight</strong>   
+    <strong>____</strong>    <strong>____</strong>    <strong>__________________</strong>
+
+     2.5     2.5    0.0327096956119199
+     5.5     5.5      0.33554927562591
+    10.5    10.5    0.0797754024177188
+    15.5    15.5    0.0354716722567065
+
+All terrain interpolation tests passed.
+All additional interpolation tests passed.
+No figures to save.

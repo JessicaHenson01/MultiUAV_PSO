@@ -1,0 +1,48 @@
+    <strong>Test</strong>           <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>           <strong>Fobj</strong>        
+    <strong>____</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___________________</strong>
+
+     1      0.176528626217121    0.173913043478261      1       0.649558330304618
+     2      0.249649177343343    0.173913043478261      1       0.576437779178396
+     3      0.176528626217121    0.869565217391304      1     -0.0460938436084255
+     4      0.176528626217121    0.173913043478261    0.4       0.049558330304618
+     5      0.176528626217121    0.173913043478261      0      -0.350441669695382
+
+All objective function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testObjFunction
+    <strong>Test</strong>           <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>           <strong>Fobj</strong>        
+    <strong>____</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___________________</strong>
+
+     1      0.176528626217121    0.173913043478261      1       0.649558330304618
+     2      0.249649177343343    0.173913043478261      1       0.576437779178396
+     3      0.176528626217121    0.869565217391304      1     -0.0460938436084255
+     4      0.176528626217121    0.173913043478261    0.4       0.049558330304618
+     5      0.176528626217121    0.173913043478261      0      -0.350441669695382
+
+All objective function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testObjFunction
+    <strong>Test</strong>           <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>           <strong>Fobj</strong>        
+    <strong>____</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___________________</strong>
+
+     1      0.176528626217121    0.173913043478261      1       0.649558330304618
+     2      0.249649177343343    0.173913043478261      1       0.576437779178396
+     3      0.176528626217121    0.869565217391304      1     -0.0460938436084255
+     4      0.176528626217121    0.173913043478261    0.4       0.049558330304618
+     5      0.176528626217121    0.173913043478261      0      -0.350441669695382
+
+All objective function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testObjFunction
+    <strong>Test</strong>           <strong>FEC</strong>                 <strong>FFRE</strong>           <strong>FSAI</strong>           <strong>Fobj</strong>        
+    <strong>____</strong>    <strong>_________________</strong>    <strong>_________________</strong>    <strong>____</strong>    <strong>___________________</strong>
+
+     1      0.176528626217121    0.173913043478261      1       0.649558330304618
+     2      0.249649177343343    0.173913043478261      1       0.576437779178396
+     3      0.176528626217121    0.869565217391304      1     -0.0460938436084255
+     4      0.176528626217121    0.173913043478261    0.4       0.049558330304618
+     5      0.176528626217121    0.173913043478261      0      -0.350441669695382
+
+All objective function validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testObjFunction

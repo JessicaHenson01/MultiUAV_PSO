@@ -1,0 +1,48 @@
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CRC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          0           0
+
+All coverage range constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCoverageRangeConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CRC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          0           0
+
+All coverage range constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCoverageRangeConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CRC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          0           0
+
+All coverage range constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCoverageRangeConstraint
+    <strong>Test</strong>    <strong>Violations</strong>    <strong>CRC</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___</strong>
+
+     1          0           0
+     2          1         -10
+     3          2         -20
+     4          0           0
+     5          0           0
+
+All coverage range constraint validation tests passed.
+Saved 1 figures to:
+/Users/jessicahenson/Documents/MATLAB/MultiUAV_PSO/results/final/validation/testCoverageRangeConstraint

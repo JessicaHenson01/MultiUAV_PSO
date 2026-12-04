@@ -1,0 +1,2 @@
+CoveragePercent,CoveredCells,EligibleCells,StopReason,Particles,MaxRounds,RoundsExecuted,Seed,Departed,AtInitialLocation
+99.7474747474748,395,396,No progress for three rounds,150,20,8,0,4,2

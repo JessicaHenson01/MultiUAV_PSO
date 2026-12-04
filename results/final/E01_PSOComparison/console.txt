@@ -1,0 +1,64 @@
+
+experimentPSOComparison
+    <strong>Seed</strong>    <strong>StandardFitness</strong>     <strong>ModifiedFitness</strong>     <strong>ModifiedMinusStandard</strong>      <strong>StandardSeconds</strong>         <strong>ModifiedSeconds</strong>       <strong>StandardFirstHit</strong>    <strong>ModifiedFirstHit</strong>
+    <strong>____</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>_____________________</strong>    <strong>____________________</strong>    <strong>____________________</strong>    <strong>________________</strong>    <strong>________________</strong>
+
+     0      8.10621358943975    8.10619382519413    -1.97642456143399e-05     0.00920129166666667     0.00116645833333333           5                    1       
+     1       8.1062135894378    8.10620954635504    -4.04308275747667e-06              0.00096725     0.00109433333333333           3                    5       
+     2      8.10621358942889    8.10620825812922     -5.3312996648458e-06             0.000931125     0.00117191666666667           5                    4       
+     3      8.10621358944091     8.1061860089508    -2.75804901104237e-05              0.00111175    0.000839291666666667           3                    6       
+     4      8.10621358925568    8.10616331030267    -5.02789530116843e-05    0.000930791666666667    0.000809083333333333           5                    4       
+     5      8.10621358943863    8.10618451777187    -2.90716667628033e-05               0.0009005             0.000822625           1                    5       
+     6      8.10621358943652     8.1062103485553    -3.24088122205524e-06    0.000834166666666667    0.000927041666666667           3                   10       
+     7      8.10621358943677    8.10621071944478    -2.86999198984006e-06    0.000897041666666667             0.000800375           1                    2       
+     8      8.10621358943901    8.10621237692834    -1.21251066786954e-06    0.000884916666666667    0.000793916666666667           4                    8       
+     9      8.10621358938371    8.10617765373788    -3.59356458332627e-05                0.000812    0.000792833333333333           5                    6       
+
+         <strong>Algorithm</strong>          <strong>MeanFinalFitness</strong>      <strong>StdFinalFitness</strong>         <strong>BestFitness</strong>           <strong>MeanSeconds</strong>        <strong>TargetHits</strong>    <strong>MedianFirstHit</strong>
+    <strong>____________________</strong>    <strong>________________</strong>    <strong>____________________</strong>    <strong>________________</strong>    <strong>___________________</strong>    <strong>__________</strong>    <strong>______________</strong>
+
+    {'Conventional PSO'}    8.10621358941377    5.81324635864515e-11    8.10621358944091    0.00174708333333333        10             3.5      
+    {'Modified PSO'    }      8.106195656537    1.72076427703106e-05    8.10621237692834           0.0009217875        10               5      
+
+Modified wins: 0 of 10
+Conventional wins: 10 of 10
+Ties (within 1.0e-08): 0
+All PSO benchmark consistency checks passed.
+
+saveExperimentFigures('results/final/E01_PSOComparison');
+Saved 3 figures to:
+results/final/E01_PSOComparison
+
+diary off
+
+experimentPSOComparison
+    <strong>Seed</strong>    <strong>StandardFitness</strong>     <strong>ModifiedFitness</strong>     <strong>ModifiedMinusStandard</strong>      <strong>StandardSeconds</strong>         <strong>ModifiedSeconds</strong>       <strong>StandardFirstHit</strong>    <strong>ModifiedFirstHit</strong>
+    <strong>____</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>_____________________</strong>    <strong>____________________</strong>    <strong>____________________</strong>    <strong>________________</strong>    <strong>________________</strong>
+
+     0      8.10621358943975    8.10619382519413    -1.97642456143399e-05             0.007320625             0.001240875           5                    1       
+     1       8.1062135894378    8.10620954635504    -4.04308275747667e-06             0.001077125             0.000969375           3                    5       
+     2      8.10621358942889    8.10620825812922     -5.3312996648458e-06     0.00102083333333333              0.00096025           5                    4       
+     3      8.10621358944091     8.1061860089508    -2.75804901104237e-05    0.000865541666666667     0.00107616666666667           3                    6       
+     4      8.10621358925568    8.10616331030267    -5.02789530116843e-05    0.000878041666666667              0.00104225           5                    4       
+     5      8.10621358943863    8.10618451777187    -2.90716667628033e-05    0.000872416666666667    0.000840916666666667           1                    5       
+     6      8.10621358943652     8.1062103485553    -3.24088122205524e-06    0.000858291666666667    0.000842291666666667           3                   10       
+     7      8.10621358943677    8.10621071944478    -2.86999198984006e-06              0.00087675    0.000988416666666667           1                    2       
+     8      8.10621358943901    8.10621237692834    -1.21251066786954e-06    0.000816958333333333              0.00081325           4                    8       
+     9      8.10621358938371    8.10617765373788    -3.59356458332627e-05    0.000865916666666667    0.000777416666666667           5                    6       
+
+         <strong>Algorithm</strong>          <strong>MeanFinalFitness</strong>      <strong>StdFinalFitness</strong>         <strong>BestFitness</strong>           <strong>MeanSeconds</strong>         <strong>TargetHits</strong>    <strong>MedianFirstHit</strong>
+    <strong>____________________</strong>    <strong>________________</strong>    <strong>____________________</strong>    <strong>________________</strong>    <strong>____________________</strong>    <strong>__________</strong>    <strong>______________</strong>
+
+    {'Conventional PSO'}    8.10621358941377    5.81324635864515e-11    8.10621358944091              0.00154525        10             3.5      
+    {'Modified PSO'    }      8.106195656537    1.72076427703106e-05    8.10621237692834    0.000955120833333333        10               5      
+
+Modified wins: 0 of 10
+Conventional wins: 10 of 10
+Ties (within 1.0e-08): 0
+All PSO benchmark consistency checks passed.
+
+saveExperimentFigures('results/final/E01_PSOComparison');
+Saved 3 figures to:
+results/final/E01_PSOComparison
+
+diary off
